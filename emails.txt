@@ -1,0 +1,15 @@
+alice@gmail.com
+bob@yahoo.com
+carol@hotmail.com
+alice@gmail.com
+bad@@example.com
+user@gmail.com;
+user@gmail.com:
+user@gmail.com;bad
+john@live.com
+doe@live.com
+olivia@yahoo.com
+sher@hotmail.com
+sher1@hotmail.com
+sher2@hotmail.com
+
